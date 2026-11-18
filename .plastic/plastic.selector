@@ -1,0 +1,4 @@
+repository "Frame Rate Fury/Frame Rate Fury@9072486892400@cloud"
+  path "/"
+    br "/main"
+    co "/main"
