@@ -4,7 +4,7 @@ Shoot'em up spatial 2D vertical, développé avec **Unity 6 (6000.3.1f1)**, pour
 
 ## Composition du groupe
 
-Logann Grange
+Logann Grange et
 Yannis Sandoval
 
 ## Description du projet
