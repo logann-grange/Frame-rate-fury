@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: dac479e41d01f744f825cd6753801374
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1144764278000159495
+    second: btnPause_0
+  - first:
+      213: -2701676946933046943
+    second: btnPause_1
+  - first:
+      213: -1092003737772706393
+    second: btnPause_2
+  - first:
+      213: -1855616227378000643
+    second: btnPause_3
+  - first:
+      213: 7087729767352239409
+    second: btnPause_4
+  - first:
+      213: 6246000416698527426
+    second: btnPause_5
+  - first:
+      213: 3957281050869384584
+    second: btnPause_6
+  - first:
+      213: 5975340605032604111
+    second: btnPause_7
+  - first:
+      213: -4953567110633692877
+    second: btnPause_8
+  - first:
+      213: 5484018473014435236
+    second: btnPause_9
+  - first:
+      213: 5231056487593684404
+    second: btnPause_10
+  - first:
+      213: 4191144330809700248
+    second: btnPause_11
+  - first:
+      213: -7024239761762707542
+    second: btnPause_12
+  - first:
+      213: 800099631449465380
+    second: btnPause_13
+  - first:
+      213: 8558843614559898271
+    second: btnPause_14
+  - first:
+      213: -632855903225328615
+    second: btnPause_15
+  - first:
+      213: 2692163507578768250
+    second: btnPause_16
+  - first:
+      213: 5600743412726258267
+    second: btnPause_17
+  - first:
+      213: -8225920107056379807
+    second: btnPause_18
+  - first:
+      213: 8841439727899747620
+    second: btnPause_19
+  - first:
+      213: 7304216438038754496
+    second: btnPause_20
+  - first:
+      213: -102764153226132112
+    second: btnPause_21
+  - first:
+      213: 8252084231743392522
+    second: btnPause_22
+  - first:
+      213: -2966472875313743174
+    second: btnPause_23
+  - first:
+      213: 6281524722942652385
+    second: btnPause_24
+  - first:
+      213: 2218661290948434149
+    second: btnPause_25
+  - first:
+      213: 110484336321804977
+    second: btnPause_26
+  - first:
+      213: -7132489887143759406
+    second: btnPause_27
+  - first:
+      213: -688668131380032653
+    second: btnPause_28
+  - first:
+      213: -2144821029928001768
+    second: btnPause_29
+  - first:
+      213: 3551870755382711073
+    second: btnPause_30
+  - first:
+      213: -1851618523955980138
+    second: btnPause_31
+  - first:
+      213: -8420622367263228655
+    second: btnPause_32
+  - first:
+      213: -1966221556112372596
+    second: btnPause_33
+  - first:
+      213: 5088250459794218115
+    second: btnPause_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: btnPause_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1285
+        height: 1180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b81cdab0503ef00800000000000000
+      internalID: 1144764278000159495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1160
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161a1308127b18ad0800000000000000
+      internalID: -2701676946933046943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_2
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5b8acd26c68d0f0800000000000000
+      internalID: -1092003737772706393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_3
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1166
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc0fa76fd68f36e0800000000000000
+      internalID: -1855616227378000643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_4
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1162
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1350ef6cbacac5260800000000000000
+      internalID: 7087729767352239409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_5
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cee14849404ea650800000000000000
+      internalID: 6246000416698527426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_6
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1130
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885447136261be630800000000000000
+      internalID: 3957281050869384584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_7
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1140
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1afee1f9cace250800000000000000
+      internalID: 5975340605032604111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_8
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 742
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331ee9f35f4614bb0800000000000000
+      internalID: -4953567110633692877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 631
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad94b1eeb52b1c40800000000000000
+      internalID: 5484018473014435236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_10
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 584
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd260ff822789840800000000000000
+      internalID: 5231056487593684404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 487
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fed40309fe92a30800000000000000
+      internalID: 4191144330809700248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 423
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa795f61723e48e90800000000000000
+      internalID: -7024239761762707542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 342
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422677d20668a1b00800000000000000
+      internalID: 800099631449465380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_14
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 330
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a86f5bbee17c670800000000000000
+      internalID: 8558843614559898271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_15
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 295
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cce36b8e4a737f0800000000000000
+      internalID: -632855903225328615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_16
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 282
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b808a427c7c5520800000000000000
+      internalID: 2692163507578768250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 284
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a58a9b576d9bd40800000000000000
+      internalID: 5600743412726258267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_18
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 248
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1684924de39a7dd80800000000000000
+      internalID: -8225920107056379807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_19
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 90
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425ad7ca69a13ba70800000000000000
+      internalID: 8841439727899747620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_20
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 64
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c47ed7a62acd5560800000000000000
+      internalID: 7304216438038754496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_21
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 100
+        width: 54
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075005f0c88e29ef0800000000000000
+      internalID: -102764153226132112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_22
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 82
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bcaa923ea458270800000000000000
+      internalID: 8252084231743392522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_23
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 86
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abab71f03a8f4d6d0800000000000000
+      internalID: -2966472875313743174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_24
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 80
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efa4de54757c2750800000000000000
+      internalID: 6281524722942652385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_25
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 43
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e814eb60b44ace10800000000000000
+      internalID: 2218661290948434149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_26
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 64
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bab4b32be4888100800000000000000
+      internalID: 110484336321804977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_27
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 75
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1fab8bc3e440d90800000000000000
+      internalID: -7132489887143759406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_28
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 71
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b06f4bbfb5176f0800000000000000
+      internalID: -688668131380032653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_29
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 64
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f9a5413a01c32e0800000000000000
+      internalID: -2144821029928001768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_30
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 54
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1235fa622a7ca4130800000000000000
+      internalID: 3551870755382711073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_31
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 37
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698121443cabd46e0800000000000000
+      internalID: -1851618523955980138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_32
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 33
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11df0934290f32b80800000000000000
+      internalID: -8420622367263228655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_33
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 31
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cc43689e396b4e0800000000000000
+      internalID: -1966221556112372596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnPause_34
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 15
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c9040a5d81d9640800000000000000
+      internalID: 5088250459794218115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      btnPause_0: 1144764278000159495
+      btnPause_1: -2701676946933046943
+      btnPause_10: 5231056487593684404
+      btnPause_11: 4191144330809700248
+      btnPause_12: -7024239761762707542
+      btnPause_13: 800099631449465380
+      btnPause_14: 8558843614559898271
+      btnPause_15: -632855903225328615
+      btnPause_16: 2692163507578768250
+      btnPause_17: 5600743412726258267
+      btnPause_18: -8225920107056379807
+      btnPause_19: 8841439727899747620
+      btnPause_2: -1092003737772706393
+      btnPause_20: 7304216438038754496
+      btnPause_21: -102764153226132112
+      btnPause_22: 8252084231743392522
+      btnPause_23: -2966472875313743174
+      btnPause_24: 6281524722942652385
+      btnPause_25: 2218661290948434149
+      btnPause_26: 110484336321804977
+      btnPause_27: -7132489887143759406
+      btnPause_28: -688668131380032653
+      btnPause_29: -2144821029928001768
+      btnPause_3: -1855616227378000643
+      btnPause_30: 3551870755382711073
+      btnPause_31: -1851618523955980138
+      btnPause_32: -8420622367263228655
+      btnPause_33: -1966221556112372596
+      btnPause_34: 5088250459794218115
+      btnPause_4: 7087729767352239409
+      btnPause_5: 6246000416698527426
+      btnPause_6: 3957281050869384584
+      btnPause_7: 5975340605032604111
+      btnPause_8: -4953567110633692877
+      btnPause_9: 5484018473014435236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

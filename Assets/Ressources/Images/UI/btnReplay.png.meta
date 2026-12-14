@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 7756c9218f48b9d45bc9b3658e70fa6f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5717650917773855727
+    second: btnReplay_0
+  - first:
+      213: -201983859775395748
+    second: btnReplay_1
+  - first:
+      213: 5687069812218274553
+    second: btnReplay_2
+  - first:
+      213: -7035118559164746574
+    second: btnReplay_3
+  - first:
+      213: 6798127343273773121
+    second: btnReplay_4
+  - first:
+      213: 1067402559253457070
+    second: btnReplay_5
+  - first:
+      213: 8139024764768101488
+    second: btnReplay_6
+  - first:
+      213: -1261291480122037711
+    second: btnReplay_7
+  - first:
+      213: 8448923471697536224
+    second: btnReplay_8
+  - first:
+      213: 3649121777367856020
+    second: btnReplay_9
+  - first:
+      213: -396096242170995780
+    second: btnReplay_10
+  - first:
+      213: 4045793551122510455
+    second: btnReplay_11
+  - first:
+      213: -3471822879682621829
+    second: btnReplay_12
+  - first:
+      213: -5303337597849010849
+    second: btnReplay_13
+  - first:
+      213: 5663267660464189125
+    second: btnReplay_14
+  - first:
+      213: 5260657176942500501
+    second: btnReplay_15
+  - first:
+      213: 138654259076436736
+    second: btnReplay_16
+  - first:
+      213: -8624804345985798352
+    second: btnReplay_17
+  - first:
+      213: -2373648780226935463
+    second: btnReplay_18
+  - first:
+      213: 2377195642958303059
+    second: btnReplay_19
+  - first:
+      213: -9024876419053445647
+    second: btnReplay_20
+  - first:
+      213: 4305525266393202938
+    second: btnReplay_21
+  - first:
+      213: -6098830648784977912
+    second: btnReplay_22
+  - first:
+      213: -9037492008690427611
+    second: btnReplay_23
+  - first:
+      213: 3786439845215582109
+    second: btnReplay_24
+  - first:
+      213: -1378891626723267855
+    second: btnReplay_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: btnReplay_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 2141
+        height: 651
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febc89f573d295f40800000000000000
+      internalID: 5717650917773855727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_1
+      rect:
+        serializedVersion: 2
+        x: 2121
+        y: 142
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58a9bbefb8623df0800000000000000
+      internalID: -201983859775395748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_2
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 95
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f22e12ecd78cee40800000000000000
+      internalID: 5687069812218274553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_3
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b43a30b1fc3e5e90800000000000000
+      internalID: -7035118559164746574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_4
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14804b9fcccc75e50800000000000000
+      internalID: 6798127343273773121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_5
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 81
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea825a8e8fc20de00800000000000000
+      internalID: 1067402559253457070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_6
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 53
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0742c12b6ef93f070800000000000000
+      internalID: 8139024764768101488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_7
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 63
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a6919d41efe7ee0800000000000000
+      internalID: -1261291480122037711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_8
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 63
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4edf8122b904570800000000000000
+      internalID: 8448923471697536224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_9
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 55
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49337223ce844a230800000000000000
+      internalID: 3649121777367856020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_10
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbd78cf098c08af0800000000000000
+      internalID: -396096242170995780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_11
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 53
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77239399ccb852830800000000000000
+      internalID: 4045793551122510455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_12
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 47
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e81754c7b91dfc0800000000000000
+      internalID: -3471822879682621829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d7c349d82c666b0800000000000000
+      internalID: -5303337597849010849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_14
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 37
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceece19ee7f79e40800000000000000
+      internalID: 5663267660464189125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_15
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 35
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a54cc84db910940800000000000000
+      internalID: 5260657176942500501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_16
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 50
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00398d260599ce100800000000000000
+      internalID: 138654259076436736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_17
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 49
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f654cb42a8e4880800000000000000
+      internalID: -8624804345985798352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_18
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 43
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955c801b20b1f0fd0800000000000000
+      internalID: -2373648780226935463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_19
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fc224a7de7df020800000000000000
+      internalID: 2377195642958303059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_20
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 47
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd158476b231c280800000000000000
+      internalID: -9024876419053445647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_21
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 29
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af006da0b6c40cb30800000000000000
+      internalID: 4305525266393202938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_22
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 35
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80008e186d99c5ba0800000000000000
+      internalID: -6098830648784977912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_23
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529539996e0649280800000000000000
+      internalID: -9037492008690427611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_24
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 31
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97b5715af22c8430800000000000000
+      internalID: 3786439845215582109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btnReplay_25
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 15
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa26650f513ddce0800000000000000
+      internalID: -1378891626723267855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      btnReplay_0: 5717650917773855727
+      btnReplay_1: -201983859775395748
+      btnReplay_10: -396096242170995780
+      btnReplay_11: 4045793551122510455
+      btnReplay_12: -3471822879682621829
+      btnReplay_13: -5303337597849010849
+      btnReplay_14: 5663267660464189125
+      btnReplay_15: 5260657176942500501
+      btnReplay_16: 138654259076436736
+      btnReplay_17: -8624804345985798352
+      btnReplay_18: -2373648780226935463
+      btnReplay_19: 2377195642958303059
+      btnReplay_2: 5687069812218274553
+      btnReplay_20: -9024876419053445647
+      btnReplay_21: 4305525266393202938
+      btnReplay_22: -6098830648784977912
+      btnReplay_23: -9037492008690427611
+      btnReplay_24: 3786439845215582109
+      btnReplay_25: -1378891626723267855
+      btnReplay_3: -7035118559164746574
+      btnReplay_4: 6798127343273773121
+      btnReplay_5: 1067402559253457070
+      btnReplay_6: 8139024764768101488
+      btnReplay_7: -1261291480122037711
+      btnReplay_8: 8448923471697536224
+      btnReplay_9: 3649121777367856020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

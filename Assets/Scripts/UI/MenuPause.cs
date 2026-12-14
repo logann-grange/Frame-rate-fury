@@ -1,10 +1,15 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MenuPause : MonoBehaviour
 {
 
     [SerializeField] private GameObject pauseMenu;
+    [SerializeField] private GameObject optionMenu;
     [SerializeField] private bool pauseGameWhenOpen = true;
+    [SerializeField] private EntitySpawner entitySpawner;
+
+
 
     private void Update()
     {
@@ -20,12 +25,27 @@ public class MenuPause : MonoBehaviour
             Time.timeScale = open ? 0f : 1f;
     }
 
+    public void OpenOptionMenu()
+    {
+        pauseMenu.SetActive(false);
+        optionMenu.SetActive(true);
+    }
 
     public void ReturnToMainMenu()
     {
-        // Time.timeScale = 1f;
         Time.timeScale = 1f;
-        Application.Quit(); // a modifier
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    public void ReturnToPauseMenu()
+    {
+        optionMenu.SetActive(false);
+        pauseMenu.SetActive(true);
+    }
+
+    public void TestPerformances()
+    {
+        entitySpawner.SpawnEntity();
     }
 }
 
