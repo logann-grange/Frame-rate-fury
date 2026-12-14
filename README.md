@@ -15,7 +15,6 @@ Le joueur pilote un vaisseau qui tire automatiquement vers le haut. Il doit surv
 - Chaque ennemi ou astéroïde détruit rapporte des points.
 - L'interface affiche le score, le numéro de vague, la barre de vie, les FPS et le nombre d'entités présentes.
 - Deux modes de contrôle sont disponibles : **joystick dynamique** et **drag** (le vaisseau suit le doigt).
-- Le projet est conçu pour étudier les performances : **object pooling** pour les projectiles et les astéroïdes, et un bouton de test qui fait apparaître des ennemis supplémentaires.
 
 ## Mode d'emploi
 
